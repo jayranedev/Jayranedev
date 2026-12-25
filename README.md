@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/activity" alt="GitHub Activity for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/activity?v=2" alt="GitHub Activity for jayranedev" width="880" />
 </p>
 
 <p align="center">
