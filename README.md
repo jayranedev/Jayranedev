@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/activity?v=3" alt="GitHub Activity for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/activity?v=4" alt="GitHub Activity for jayranedev" width="880" />
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/stats" alt="GitHub Stats for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/stats?v=2" alt="GitHub Stats for jayranedev" width="880" />
 </p>
 
 <p align="center">
