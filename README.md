@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://jayrane.dev">
-    <img src="https://github-profile-components.vercel.app/api/hero" alt="Jay Rane — AI/ML Engineer based in India" width="880" />
+    <img src="https://github-profile-components.vercel.app/api/hero?v=2" alt="Jay Rane — AI/ML Engineer based in India" width="880" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/activity?v=2" alt="GitHub Activity for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/activity?v=3" alt="GitHub Activity for jayranedev" width="880" />
 </p>
 
 <p align="center">
@@ -41,6 +41,6 @@
 
 <p align="center">
   <a href="https://jayrane.dev">
-    <img src="https://github-profile-components.vercel.app/api/footer" alt="Contact links and footer for Jay Rane" width="880" />
+    <img src="https://github-profile-components.vercel.app/api/footer?v=2" alt="Contact links and footer for Jay Rane" width="880" />
   </a>
 </p>
