@@ -12,15 +12,15 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/about?v=2" alt="About Jay Rane — Currently, Past, Experience, and Education" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/about?v=3" alt="About Jay Rane — Currently, Past, Experience, and Education" width="880" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/projects?v=2" alt="Featured Projects: JugaadGPT, Smart Attendance System, Carbon Bazaar, and jayrane.dev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/projects?v=3" alt="Featured Projects: JugaadGPT, Smart Attendance System, Carbon Bazaar, and jayrane.dev" width="880" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/awards?v=2" alt="Honors and Grants: InfoFest 2024, FiiRE Incubation Program, GEC Startup Standoff, GEC Pitch Tank, Converge 2.0" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/awards?v=3" alt="Honors and Grants: InfoFest 2024, FiiRE Incubation Program, GEC Startup Standoff, GEC Pitch Tank, Converge 2.0" width="880" />
 </p>
 
 <p align="center">
@@ -28,11 +28,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/activity?v=5" alt="GitHub Activity for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/activity?v=6" alt="GitHub Activity for jayranedev" width="880" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-components.vercel.app/api/stats?v=3" alt="GitHub Stats for jayranedev" width="880" />
+  <img src="https://github-profile-components.vercel.app/api/stats?v=4" alt="GitHub Stats for jayranedev" width="880" />
 </p>
 
 <p align="center">
